@@ -1,4 +1,3 @@
-# 4-bit RGB LED
 ## Introduction
 RGB LED Module is composed of four full-color WS2812 RGB LED.Color LED module
 with four full-color highlight RGB LED WS2812 design completed. WS2812 is a set of control
@@ -21,7 +20,8 @@ light.
 * Module size: 28 * 21 * 7.3MM (L * W * H)
 * Module weight: 2.6g
 ## Example
-`#include <Adafruit_NeoPixel.h>
+`
+#include <Adafruit_NeoPixel.h>
 #define Red Color(255,0,0)
 #define Green Color(0,255,0)
 #define Blue Color(0,0,255)
@@ -59,4 +59,5 @@ pixels.setPixelColor(i, c); // Moderately bright green color.
 pixels.show(); // This sends the updated pixel color to the hardware.
 delay(delayval); // Delay for a period of time (in milliseconds).
 }
-}`
+}
+`
